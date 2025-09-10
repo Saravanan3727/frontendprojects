@@ -1,0 +1,86 @@
+body{
+    border: 2px;
+    width: 800px;
+    height: 800px;
+    position: relative;
+    left: 200px;
+    background-color: aqua;
+    
+    
+}
+.start{
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    position: relative;
+    top: 400px;
+    
+}
+h1{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 300px;
+}
+h2{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 300px;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 350px;
+    
+}
+.input{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 340px;
+    size-adjust: 30px;
+    
+}
+.count{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 400px;
+    font-size: 30px;
+    
+}
+#demo{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 370px;
+    
+}
+win{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 370px;
+    font-size: 40px;
+}
+loose{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 370px;
+    font-size: 40px;
+}
+.restart{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 390px;
+    font-size: 40px;
+}
+.count1{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 400px;

@@ -1,0 +1,108 @@
+.clouds{
+    border: 2px solid black;
+    background-color: aqua;
+    width: 800px;
+    height: 600px;
+    position: relative;
+    overflow: hidden;
+}
+.sun1{
+    border: 2px;
+    background-color: yellow;
+    width: 80px;
+    height: 80px;
+    position: relative;
+    left: 300px;
+    top: 480px;
+    border-radius: 100px  100px 100px 100px;
+    position: absolute;
+    overflow: hidden;
+    animation: movesun 10s linear infinite alternate;
+    z-index: 1s;
+
+}
+.mountain1{
+    border: 2px solid black;
+    width: 340px;
+    height: 300px;
+    background-color: blue;
+    rotate: 50deg;
+    position: relative;
+    left: 500px;
+    top: 450px;
+}
+.mountain2{
+    border: 2px solid black;
+    width: 350px;
+    height: 300px;
+    background-color: blue;
+    rotate: 45deg;
+    position: relative;
+    left: 30px;
+    top: 200px;
+}
+.mountain3{
+    border: 2px solid black;
+    width: 350px;
+    height: 300px;
+    background-color: blue;
+    rotate: 45deg;
+    position: relative;
+    left: 300px;
+    top: -100px;
+    
+}
+@keyframes movesun{
+    from{
+        top:0px;
+    }to{
+        top:600px;
+        background-color: orangered;
+    }
+}
+.cloud1{
+    position: absolute;
+    bottom: 400px;
+    right: 500px;
+    animation: movecloud1 15s linear infinite ;
+    z-index: 3;
+
+}
+@keyframes movecloud1{
+    from{
+        left:0px;
+    }to{
+        left:800px;
+    }
+}
+.cloud2{
+    position: absolute;
+    bottom: 350px;
+    right: 500px;
+    animation: movecloud2 10s linear infinite ;
+    z-index: 3;
+    
+
+}
+@keyframes movecloud2{
+    from{
+        left:0px;
+    }to{
+        left:800px;
+    }
+}
+.cloud3{
+    position: absolute;
+    bottom: 500px;
+    right: 500px;
+    animation: movecloud3 20s linear infinite ;
+    z-index: 3;
+
+}
+@keyframes movecloud3{
+    from{
+        left:0px;
+    }to{
+        left:800px;
+    }
+}
